@@ -19,3 +19,4 @@ This repository contains audit reports for all of Initia's codebases.
 ## Incident reports
 
 - [Initia Security Incident of November 9, 2026 Report](initia_infra_exploit_post_mortem_261215.pdf) — published December 15, 2026 by Initia.
+- [Initia Security Incident of October 23, 2026 Report](initia_exploit_post_mortem_261112.pdf) — published November 12, 2026 by Initia.
